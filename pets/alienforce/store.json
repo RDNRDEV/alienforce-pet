@@ -1,0 +1,25 @@
+{
+  "id": "alienforce",
+  "name": "Alien Force Omnitrix",
+  "version": "1.0.0",
+  "description": "The recalibrated Omnitrix from Ben 10: Alien Force as a smooth picture pet. Official watch artwork and all 20 Alien Force forms — tap to transform, with name bubbles, sparkles and a Hero Time! montage.",
+  "authors": [
+    {
+      "name": "RDNRDEV",
+      "github": "RDNRDEV"
+    }
+  ],
+  "license": "Fan use only — Ben 10 © Cartoon Network",
+  "tags": [
+    "ben10",
+    "alien-force",
+    "omnitrix",
+    "cartoon",
+    "watch",
+    "aliens",
+    "transformation",
+    "fan-art"
+  ],
+  "emoji": "⌚",
+  "source": "https://github.com/RDNRDEV/alienforce-pet"
+}

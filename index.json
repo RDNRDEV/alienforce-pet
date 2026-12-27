@@ -1,0 +1,65 @@
+{
+  "format": "antigem-pet-index",
+  "format_version": 1,
+  "repository": "RDNRDEV/alienforce-pet",
+  "name": "Alien Force Omnitrix Pet",
+  "description": "Unofficial fan-made Ben 10: Alien Force recalibrated Omnitrix pet using official artwork for the watch and all 20 Alien Force forms.",
+  "pets": [
+    {
+      "id": "alienforce",
+      "name": "Alien Force Omnitrix",
+      "version": "1.0.0",
+      "description": "The recalibrated Omnitrix from Ben 10: Alien Force as a smooth picture pet. Official watch artwork and all 20 Alien Force forms — tap to transform, with name bubbles, sparkles and a Hero Time! montage.",
+      "authors": [
+        {
+          "name": "RDNRDEV",
+          "github": "RDNRDEV"
+        }
+      ],
+      "license": "Fan use only — Ben 10 © Cartoon Network",
+      "tags": [
+        "ben10",
+        "alien-force",
+        "omnitrix",
+        "cartoon",
+        "watch",
+        "aliens",
+        "transformation",
+        "fan-art"
+      ],
+      "emoji": "⌚",
+      "source": "https://github.com/RDNRDEV/alienforce-pet/tree/main/pets/alienforce",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 46,
+      "frames": 275,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "juggling",
+        "sweeping",
+        "notification",
+        "attention",
+        "error",
+        "sleeping",
+        "waking"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed",
+        "drag"
+      ],
+      "preview": "pets/alienforce/preview.png",
+      "preview_sha256": "03ac28cad54ef9a40b3aef09d2451f995128cf40b8c73715116989a285d1d1b3",
+      "preview_commit": "",
+      "zip": "dist/alienforce.zip",
+      "size": 6284493,
+      "sha256": "7d97587acfb5d2c556a0ea2ffa6053f7d539a5def4b8b98e8900377bfecd129b",
+      "commit": "",
+      "updated": "2026-12-27T19:10:54+05:30"
+    }
+  ]
+}
