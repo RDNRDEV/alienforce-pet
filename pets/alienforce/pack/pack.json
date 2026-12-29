@@ -5,7 +5,7 @@
   "author": "RDNRDEV",
   "license": "Fan use only — Ben 10 © Cartoon Network",
   "source": "https://github.com/RDNRDEV/alienforce-pet",
-  "description": "The recalibrated Omnitrix from Ben 10: Alien Force as a smooth picture pet. Official watch artwork and all 20 Alien Force forms — tap to transform, with name bubbles, sparkles and a Hero Time! montage.",
+  "description": "The recalibrated Omnitrix from Ben 10: Alien Force as a smooth picture pet. Official watch artwork and all 14 Alien Force forms — tap to transform, with name bubbles, sparkles and a Hero Time! montage.",
   "pixelArt": false,
   "scale": 1,
   "canvas": {
@@ -899,102 +899,8 @@
         }
       ]
     },
-    "toCannonbolt": {
-      "sheet": "toCannonbolt.png",
-      "frameW": 200,
-      "frameH": 200,
-      "cols": 6,
-      "box": {
-        "x": 0,
-        "y": 0,
-        "w": 200,
-        "h": 200
-      },
-      "loop": false,
-      "frames": [
-        {
-          "i": 0,
-          "ms": 90
-        },
-        {
-          "i": 1,
-          "ms": 110
-        },
-        {
-          "i": 2,
-          "ms": 100
-        },
-        {
-          "i": 3,
-          "ms": 110
-        },
-        {
-          "i": 4,
-          "ms": 100
-        },
-        {
-          "i": 5,
-          "ms": 140
-        },
-        {
-          "i": 4,
-          "ms": 160
-        },
-        {
-          "i": 5,
-          "ms": 300
-        }
-      ]
-    },
     "toChromastone": {
       "sheet": "toChromastone.png",
-      "frameW": 200,
-      "frameH": 200,
-      "cols": 6,
-      "box": {
-        "x": 0,
-        "y": 0,
-        "w": 200,
-        "h": 200
-      },
-      "loop": false,
-      "frames": [
-        {
-          "i": 0,
-          "ms": 90
-        },
-        {
-          "i": 1,
-          "ms": 110
-        },
-        {
-          "i": 2,
-          "ms": 100
-        },
-        {
-          "i": 3,
-          "ms": 110
-        },
-        {
-          "i": 4,
-          "ms": 100
-        },
-        {
-          "i": 5,
-          "ms": 140
-        },
-        {
-          "i": 4,
-          "ms": 160
-        },
-        {
-          "i": 5,
-          "ms": 300
-        }
-      ]
-    },
-    "toDiamondhead": {
-      "sheet": "toDiamondhead.png",
       "frameW": 200,
       "frameH": 200,
       "cols": 6,
@@ -1087,102 +993,8 @@
         }
       ]
     },
-    "toGhostfreak": {
-      "sheet": "toGhostfreak.png",
-      "frameW": 200,
-      "frameH": 200,
-      "cols": 6,
-      "box": {
-        "x": 0,
-        "y": 0,
-        "w": 200,
-        "h": 200
-      },
-      "loop": false,
-      "frames": [
-        {
-          "i": 0,
-          "ms": 90
-        },
-        {
-          "i": 1,
-          "ms": 110
-        },
-        {
-          "i": 2,
-          "ms": 100
-        },
-        {
-          "i": 3,
-          "ms": 110
-        },
-        {
-          "i": 4,
-          "ms": 100
-        },
-        {
-          "i": 5,
-          "ms": 140
-        },
-        {
-          "i": 4,
-          "ms": 160
-        },
-        {
-          "i": 5,
-          "ms": 300
-        }
-      ]
-    },
     "toGoop": {
       "sheet": "toGoop.png",
-      "frameW": 200,
-      "frameH": 200,
-      "cols": 6,
-      "box": {
-        "x": 0,
-        "y": 0,
-        "w": 200,
-        "h": 200
-      },
-      "loop": false,
-      "frames": [
-        {
-          "i": 0,
-          "ms": 90
-        },
-        {
-          "i": 1,
-          "ms": 110
-        },
-        {
-          "i": 2,
-          "ms": 100
-        },
-        {
-          "i": 3,
-          "ms": 110
-        },
-        {
-          "i": 4,
-          "ms": 100
-        },
-        {
-          "i": 5,
-          "ms": 140
-        },
-        {
-          "i": 4,
-          "ms": 160
-        },
-        {
-          "i": 5,
-          "ms": 300
-        }
-      ]
-    },
-    "toHeatblast": {
-      "sheet": "toHeatblast.png",
       "frameW": 200,
       "frameH": 200,
       "cols": 6,
@@ -1604,105 +1416,11 @@
         }
       ]
     },
-    "toWayBig": {
-      "sheet": "toWayBig.png",
-      "frameW": 200,
-      "frameH": 200,
-      "cols": 6,
-      "box": {
-        "x": 0,
-        "y": 0,
-        "w": 200,
-        "h": 200
-      },
-      "loop": false,
-      "frames": [
-        {
-          "i": 0,
-          "ms": 90
-        },
-        {
-          "i": 1,
-          "ms": 110
-        },
-        {
-          "i": 2,
-          "ms": 100
-        },
-        {
-          "i": 3,
-          "ms": 110
-        },
-        {
-          "i": 4,
-          "ms": 100
-        },
-        {
-          "i": 5,
-          "ms": 140
-        },
-        {
-          "i": 4,
-          "ms": 160
-        },
-        {
-          "i": 5,
-          "ms": 300
-        }
-      ]
-    },
-    "toWildmutt": {
-      "sheet": "toWildmutt.png",
-      "frameW": 200,
-      "frameH": 200,
-      "cols": 6,
-      "box": {
-        "x": 0,
-        "y": 0,
-        "w": 200,
-        "h": 200
-      },
-      "loop": false,
-      "frames": [
-        {
-          "i": 0,
-          "ms": 90
-        },
-        {
-          "i": 1,
-          "ms": 110
-        },
-        {
-          "i": 2,
-          "ms": 100
-        },
-        {
-          "i": 3,
-          "ms": 110
-        },
-        {
-          "i": 4,
-          "ms": 100
-        },
-        {
-          "i": 5,
-          "ms": 140
-        },
-        {
-          "i": 4,
-          "ms": 160
-        },
-        {
-          "i": 5,
-          "ms": 300
-        }
-      ]
-    },
     "special": {
       "sheet": "special.png",
       "frameW": 200,
       "frameH": 200,
-      "cols": 20,
+      "cols": 18,
       "box": {
         "x": 0,
         "y": 0,
@@ -1780,35 +1498,11 @@
           "ms": 90
         },
         {
-          "i": 17,
-          "ms": 90
-        },
-        {
-          "i": 18,
-          "ms": 90
-        },
-        {
-          "i": 19,
-          "ms": 90
-        },
-        {
-          "i": 20,
-          "ms": 90
-        },
-        {
-          "i": 21,
-          "ms": 90
-        },
-        {
-          "i": 22,
-          "ms": 90
-        },
-        {
           "i": 2,
           "ms": 100
         },
         {
-          "i": 23,
+          "i": 17,
           "ms": 160
         }
       ]
@@ -1851,13 +1545,9 @@
       "toAlienX",
       "toBigChill",
       "toBrainstorm",
-      "toCannonbolt",
       "toChromastone",
-      "toDiamondhead",
       "toEchoEcho",
-      "toGhostfreak",
       "toGoop",
-      "toHeatblast",
       "toHumungousaur",
       "toJetray",
       "toLodestar",
@@ -1865,21 +1555,15 @@
       "toRath",
       "toSpidermonkey",
       "toSwampfire",
-      "toMurkUpchuck",
-      "toWayBig",
-      "toWildmutt"
+      "toMurkUpchuck"
     ],
     "tapRight": [
       "toAlienX",
       "toBigChill",
       "toBrainstorm",
-      "toCannonbolt",
       "toChromastone",
-      "toDiamondhead",
       "toEchoEcho",
-      "toGhostfreak",
       "toGoop",
-      "toHeatblast",
       "toHumungousaur",
       "toJetray",
       "toLodestar",
@@ -1887,21 +1571,15 @@
       "toRath",
       "toSpidermonkey",
       "toSwampfire",
-      "toMurkUpchuck",
-      "toWayBig",
-      "toWildmutt"
+      "toMurkUpchuck"
     ],
     "tickle": [
       "toAlienX",
       "toBigChill",
       "toBrainstorm",
-      "toCannonbolt",
       "toChromastone",
-      "toDiamondhead",
       "toEchoEcho",
-      "toGhostfreak",
       "toGoop",
-      "toHeatblast",
       "toHumungousaur",
       "toJetray",
       "toLodestar",
@@ -1909,9 +1587,7 @@
       "toRath",
       "toSpidermonkey",
       "toSwampfire",
-      "toMurkUpchuck",
-      "toWayBig",
-      "toWildmutt"
+      "toMurkUpchuck"
     ],
     "annoyed": [
       "annoyed"
@@ -1961,7 +1637,7 @@
   "antigem": {
     "emoji": "⌚",
     "tag": "Alien Force Omnitrix",
-    "about": "The recalibrated Omnitrix from Ben 10: Alien Force with official watch artwork and all 20 Alien Force forms. Tap to go hero!",
+    "about": "The recalibrated Omnitrix from Ben 10: Alien Force with official watch artwork and all 14 Alien Force forms. Tap to go hero!",
     "treat": "⚡",
     "motion": {
       "bob": 1,
@@ -2022,15 +1698,6 @@
           "say": "Brainstorm!"
         }
       ],
-      "toCannonbolt": [
-        {
-          "frame": 3,
-          "fx": "sparkles",
-          "count": 8,
-          "haptic": "strong",
-          "say": "Cannonbolt!"
-        }
-      ],
       "toChromastone": [
         {
           "frame": 3,
@@ -2038,15 +1705,6 @@
           "count": 8,
           "haptic": "strong",
           "say": "Chromastone!"
-        }
-      ],
-      "toDiamondhead": [
-        {
-          "frame": 3,
-          "fx": "sparkles",
-          "count": 8,
-          "haptic": "strong",
-          "say": "Diamondhead!"
         }
       ],
       "toEchoEcho": [
@@ -2058,15 +1716,6 @@
           "say": "Echo Echo!"
         }
       ],
-      "toGhostfreak": [
-        {
-          "frame": 3,
-          "fx": "sparkles",
-          "count": 8,
-          "haptic": "strong",
-          "say": "Ghostfreak!"
-        }
-      ],
       "toGoop": [
         {
           "frame": 3,
@@ -2074,15 +1723,6 @@
           "count": 8,
           "haptic": "strong",
           "say": "Goop!"
-        }
-      ],
-      "toHeatblast": [
-        {
-          "frame": 3,
-          "fx": "sparkles",
-          "count": 8,
-          "haptic": "strong",
-          "say": "Heatblast!"
         }
       ],
       "toHumungousaur": [
@@ -2155,24 +1795,6 @@
           "count": 8,
           "haptic": "strong",
           "say": "Murk Upchuck!"
-        }
-      ],
-      "toWayBig": [
-        {
-          "frame": 3,
-          "fx": "sparkles",
-          "count": 8,
-          "haptic": "strong",
-          "say": "Way Big!"
-        }
-      ],
-      "toWildmutt": [
-        {
-          "frame": 3,
-          "fx": "sparkles",
-          "count": 8,
-          "haptic": "strong",
-          "say": "Wildmutt!"
         }
       ],
       "special": [
@@ -2277,7 +1899,7 @@
       ],
       "special": [
         "It's Hero Time!",
-        "All 20 Alien Force forms — pick your hero!"
+        "All 14 Alien Force forms — pick your hero!"
       ]
     },
     "moves": {

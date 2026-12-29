@@ -5,9 +5,25 @@ repository are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 The pet pack version is independent from repository/documentation updates.
-The current pack version is **1.0.0**.
+The current pack version is **1.1.0**.
 
 ## [Unreleased]
+
+## [1.1.0] - 2026-12-29
+
+### Changed
+- Trimmed the roster to a series-only **14 Alien Force forms** so every alien
+  belongs only to its own series and appears in only one watch pet. Removed the
+  six classic-series aliens re-unlocked during Alien Force — Cannonbolt,
+  Diamondhead, Ghostfreak, Heatblast, Way Big and Wildmutt. Kept Murk Upchuck,
+  whose first appearance was in Alien Force (“War of the Worlds: Part 1”).
+- Rebuilt the pack and all shipped assets for the 14-form roster:
+  **40 animations / 221 frames**, 40 sheets; regenerated the demo GIF, banner,
+  form cards, gallery grid, social preview, landing page and README.
+- `dist/alienforce.zip` (4,910,161 bytes, SHA-256
+  `4c81d07f6fa222fe5a335451f27ce8e2d5d096f35dd766ab32092cb372d6fccb`) and
+  `dist/alienforce.zip.sha256` download checksum.
+- Public GitHub release **v1.1.0** with `alienforce.zip`.
 
 ## [1.0.0] - 2026-12-27
 
@@ -50,4 +66,5 @@ The current pack version is **1.0.0**.
   root `LICENSE` file covering the official artwork.
 
 [Unreleased]: https://github.com/RDNRDEV/alienforce-pet/commits/main
+[1.1.0]: https://github.com/RDNRDEV/alienforce-pet/releases/tag/v1.1.0
 [1.0.0]: https://github.com/RDNRDEV/alienforce-pet/releases/tag/v1.0.0

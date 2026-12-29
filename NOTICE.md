@@ -33,18 +33,14 @@ Sourced from the **Ben 10 Wiki** on Fandom:
   ([File:Recalibrated Omnitrix.png](https://ben10.fandom.com/wiki/File:Recalibrated_Omnitrix.png)).
   Used for the idle, glow, activated and transforming watch frames; the dial
   close-up frames are a crop of the same official artwork.
-- All 20 Alien Force form artworks, one official image per form:
+- All 14 Alien Force form artworks, one official image per form:
 
 - [Alien X](https://ben10.fandom.com/wiki/File:OV_AlienX.png) — `OV_AlienX.png`
 - [Big Chill](https://ben10.fandom.com/wiki/File:OV_BigChill.png) — `OV_BigChill.png`
 - [Brainstorm](https://ben10.fandom.com/wiki/File:Brainstorm_ov.png) — `Brainstorm_ov.png`
-- [Cannonbolt](https://ben10.fandom.com/wiki/File:Cannonbolt_true_colors.png) — `Cannonbolt_true_colors.png`
 - [Chromastone](https://ben10.fandom.com/wiki/File:Chromastone_OV.png) — `Chromastone_OV.png`
-- [Diamondhead](https://ben10.fandom.com/wiki/File:Diamondhead_OV.png) — `Diamondhead_OV.png`
 - [Echo Echo](https://ben10.fandom.com/wiki/File:FullEchoEchoArt1.png) — `FullEchoEchoArt1.png`
-- [Ghostfreak](https://ben10.fandom.com/wiki/File:Ghostfreak_ov_official.png) — `Ghostfreak_ov_official.png`
 - [Goop](https://ben10.fandom.com/wiki/File:Goop_art.png) — `Goop_art.png`
-- [Heatblast](https://ben10.fandom.com/wiki/File:Heatblast_omniverse_official.png) — `Heatblast_omniverse_official.png`
 - [Humungousaur](https://ben10.fandom.com/wiki/File:Humungousaur_omniverse_official.png) — `Humungousaur_omniverse_official.png`
 - [Jetray](https://ben10.fandom.com/wiki/File:JetrayProfilePicture.png) — `JetrayProfilePicture.png`
 - [Lodestar](https://ben10.fandom.com/wiki/File:Lodestar_OV_Stand.png) — `Lodestar_OV_Stand.png`
@@ -53,8 +49,8 @@ Sourced from the **Ben 10 Wiki** on Fandom:
 - [Spidermonkey](https://ben10.fandom.com/wiki/File:Spidermonkey_omniverse_profile.png) — `Spidermonkey_omniverse_profile.png`
 - [Swampfire](https://ben10.fandom.com/wiki/File:Swampfire_ov2.png) — `Swampfire_ov2.png`
 - [Murk Upchuck](https://ben10.fandom.com/wiki/File:Murk_Upchuck_Stand.png) — `Murk_Upchuck_Stand.png` (Murk Upchuck art)
-- [Way Big](https://ben10.fandom.com/wiki/File:Way_Big_OV_Artwork.PNG) — `Way_Big_OV_Artwork.PNG`
-- [Wildmutt](https://ben10.fandom.com/wiki/File:Wildmutt_OV.png) — `Wildmutt_OV.png`
+
+The six classic-series aliens re-unlocked in Alien Force — Cannonbolt, Diamondhead, Ghostfreak, Heatblast, Way Big and Wildmutt — are not included in this pet; they belong to the Omnitrix and Ultimatrix pets. Murk Upchuck remains because its first appearance was in Alien Force (“War of the Worlds: Part 1”).
 
 The artworks are placed in transparent 200×200 frame layouts with original
 glow, scaling, rotation, dimming and motion added around them. They have not

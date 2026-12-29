@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import struct
 import sys
 import zipfile
@@ -27,13 +28,9 @@ EXPECTED_ALIENS = {
     "toAlienX": "Alien X",
     "toBigChill": "Big Chill",
     "toBrainstorm": "Brainstorm",
-    "toCannonbolt": "Cannonbolt",
     "toChromastone": "Chromastone",
-    "toDiamondhead": "Diamondhead",
     "toEchoEcho": "Echo Echo",
-    "toGhostfreak": "Ghostfreak",
     "toGoop": "Goop",
-    "toHeatblast": "Heatblast",
     "toHumungousaur": "Humungousaur",
     "toJetray": "Jetray",
     "toLodestar": "Lodestar",
@@ -42,20 +39,25 @@ EXPECTED_ALIENS = {
     "toSpidermonkey": "Spidermonkey",
     "toSwampfire": "Swampfire",
     "toMurkUpchuck": "Murk Upchuck",
-    "toWayBig": "Way Big",
-    "toWildmutt": "Wildmutt",
 }
 ALIEN_SLUGS = [
-    "alienx", "bigchill", "brainstorm", "cannonbolt", "chromastone", "diamondhead",
-    "echoecho", "ghostfreak", "goop", "heatblast", "humungousaur", "jetray",
-    "lodestar", "nanomech", "rath", "spidermonkey", "swampfire", "murkupchuck",
-    "waybig", "wildmutt",
+    "alienx", "bigchill", "brainstorm", "chromastone", "echoecho", "goop",
+    "humungousaur", "jetray", "lodestar", "nanomech", "rath", "spidermonkey",
+    "swampfire", "murkupchuck",
 ]
-EXPECTED_ANIMATIONS = 46
-EXPECTED_FRAMES = 275
-EXPECTED_SPECIAL_FRAMES = 25
-EXPECTED_ZIP_SIZE = 6284493
-EXPECTED_ZIP_SHA = "7d97587acfb5d2c556a0ea2ffa6053f7d539a5def4b8b98e8900377bfecd129b"
+REMOVED_ALIENS = {
+    "toCannonbolt": "cannonbolt",
+    "toDiamondhead": "diamondhead",
+    "toGhostfreak": "ghostfreak",
+    "toHeatblast": "heatblast",
+    "toWayBig": "waybig",
+    "toWildmutt": "wildmutt",
+}
+EXPECTED_ANIMATIONS = 40
+EXPECTED_FRAMES = 221
+EXPECTED_SPECIAL_FRAMES = 19
+EXPECTED_ZIP_SIZE = 4910161
+EXPECTED_ZIP_SHA = "4c81d07f6fa222fe5a335451f27ce8e2d5d096f35dd766ab32092cb372d6fccb"
 REQUIRED_STATES = [
     "idle", "thinking", "working", "juggling", "sweeping",
     "notification", "attention", "error", "sleeping", "waking",
@@ -121,7 +123,8 @@ def validate_store_and_index() -> tuple[dict, dict]:
             check(bool(store.get(key)), f"store.json: missing field '{key}'")
         check(store.get("id") == "alienforce", "store.json: id must be 'alienforce'")
         check(store.get("name") == "Alien Force Omnitrix", "store.json: name must be 'Alien Force Omnitrix'")
-        check(store.get("version") == "1.0.0", "store.json: version must be '1.0.0'")
+        check(store.get("version") == "1.1.0", "store.json: version must be '1.1.0'")
+        check("14 Alien Force forms" in str(store.get("description", "")), "store.json: description must mention 14 Alien Force forms")
         check(len(str(store.get("description", ""))) <= 300, "store.json: description longer than 300 chars")
         check(store.get("authors") and isinstance(store["authors"], list), "store.json: authors must be a non-empty list")
         check(store.get("source") == f"https://github.com/{REPO_SLUG}",
@@ -213,6 +216,9 @@ def validate_pack(pack: dict, label: str, png_lookup) -> None:
     check(pack.get("anchor") == {"x": 100, "baseline": 176}, f"{label}: unexpected anchor")
     check(isinstance(pack.get("animations"), dict), f"{label}: animations must be an object")
     anims = pack.get("animations") or {}
+    for removed in REMOVED_ALIENS:
+        check(removed not in anims, f"{label}: removed classic-series form '{removed}' must not be in the pack")
+    check("14 Alien Force forms" in str(pack.get("description", "")), f"{label}: description should mention 14 Alien Force forms")
     check(len(anims) == EXPECTED_ANIMATIONS,
           f"{label}: expected {EXPECTED_ANIMATIONS} animations, found {len(anims)}")
     total_frames = 0
@@ -418,44 +424,47 @@ def validate_docs() -> None:
     if html.is_file():
         text = html.read_text(encoding="utf-8")
         for needle in [
-            "demo.gif", "aliens/heatblast.png", "aliens/swampfire.png", "aliens/alienx.png",
+            "demo.gif", "aliens/swampfire.png", "aliens/alienx.png", "aliens/murkupchuck.png",
             f"https://github.com/{REPO_SLUG}",
             "https://rdnrdev.github.io/alienforce-pet/",
-            "releases/download/v1.0.0/alienforce.zip",
+            "releases/download/v1.1.0/alienforce.zip",
             "alienforce.zip.sha256",
             EXPECTED_ZIP_SHA,
-            "https://github.com/RDNRDEV/alienforce-pet/tree/main",  # placeholder replaced below
+            "14 Alien Force forms",
+            "40 animations",
+            "221 frames",
         ]:
-            if needle == "https://github.com/RDNRDEV/alienforce-pet/tree/main":
-                continue
             check(needle in text, f"docs/index.html: expected to reference {needle}")
         check("</html>" in text.lower(), "docs/index.html: missing closing </html>")
         check(text.count('class="alien"') == len(ALIEN_SLUGS),
               f"docs/index.html: expected {len(ALIEN_SLUGS)} gallery cards")
         for slug in ALIEN_SLUGS:
             check(f'aliens/{slug}.png' in text, f"docs/index.html: missing gallery card aliens/{slug}.png")
-        for old in ["omnitrix-pet", "ultimatrix-pet", "wiuaahq"]:
+        for slug in REMOVED_ALIENS.values():
+            check(f'aliens/{slug}.png' not in text, f"docs/index.html: removed form still referenced: aliens/{slug}.png")
+        for old in ["omnitrix-pet", "ultimatrix-pet", "wiuaahq", "All 20 Alien Force forms", "20 Alien Force forms"]:
             check(old not in text, f"docs/index.html: still references old string '{old}'")
-        for expected in ["46", "275", "20 Alien Force forms", "recalibrated Omnitrix"]:
-            check(expected in text, f"docs/index.html: missing '{expected}'")
     readme = ROOT / "README.md"
     if readme.is_file():
         text = readme.read_text(encoding="utf-8")
-        for old in ["omnitrix-pet", "ultimatrix-pet", "wiuaahq"]:
-            check(old not in text, f"README.md: still references old string '{old}'")
+        body = text.split("## Changelog & version")[0]
+        for old in ["omnitrix-pet", "ultimatrix-pet", "wiuaahq", "all 20 Alien Force forms", "All 20 Alien Force forms"]:
+            check(old not in body, f"README.md: still references old string '{old}'")
         for needle in [
             f"https://github.com/{REPO_SLUG}",
             "https://rdnrdev.github.io/alienforce-pet/",
-            "releases/download/v1.0.0/alienforce.zip",
+            "releases/download/v1.1.0/alienforce.zip",
             EXPECTED_ZIP_SHA,
-            "20 Alien Force forms",
-            "46 animations",
-            "275 frames",
+            "14 Alien Force forms",
+            "40 animations",
+            "221 frames",
             "recalibrated Omnitrix",
         ]:
             check(needle in text, f"README.md: expected to reference {needle}")
         for slug in ALIEN_SLUGS:
             check(f"docs/aliens/{slug}.png" in text, f"README.md: missing link docs/aliens/{slug}.png")
+        for slug in REMOVED_ALIENS.values():
+            check(f"docs/aliens/{slug}.png" not in text, f"README.md: removed form still linked: docs/aliens/{slug}.png")
     for rel in ["NOTICE.md", "CHANGELOG.md"]:
         p = ROOT / rel
         if p.is_file():
@@ -470,10 +479,13 @@ def validate_docs() -> None:
         check(f"https://github.com/{REPO_SLUG}" in text, "NOTICE.md: missing repository link")
         for form in EXPECTED_ALIENS.values():
             check(f"|{form}]" in text or f"[{form}]" in text, f"NOTICE.md: missing credit entry for {form}")
+        check(len([ln for ln in text.splitlines() if ln.startswith("- [")]) == 1 + len(EXPECTED_ALIENS),
+              "NOTICE.md: expected watch credit plus one credit line per form")
+        check("All 14 Alien Force form artworks" in text, "NOTICE.md: missing 14-form artwork credit line")
     changelog = ROOT / "CHANGELOG.md"
     if changelog.is_file():
         text = changelog.read_text(encoding="utf-8")
-        for needle in ["## [1.0.0]", "46 animations / 275 frames", EXPECTED_ZIP_SHA]:
+        for needle in ["## [1.1.0]", "## [1.0.0]", "40 animations / 221 frames", "14 Alien Force forms", EXPECTED_ZIP_SHA]:
             check(needle in text, f"CHANGELOG.md: missing '{needle}'")
     check(not (ROOT / "LICENSE").exists(),
           "LICENSE: use LICENSE-CODE only (do not put a repo-wide MIT LICENSE over fan artwork)")
