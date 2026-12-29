@@ -54,11 +54,11 @@
       ],
       "preview": "pets/alienforce/preview.png",
       "preview_sha256": "03ac28cad54ef9a40b3aef09d2451f995128cf40b8c73715116989a285d1d1b3",
-      "preview_commit": "e3be3603812f34877bd427e349ba7e56a92867ee",
+      "preview_commit": "9f1a1ef2d06d6017959c2f012037096d687421c3",
       "zip": "dist/alienforce.zip",
       "size": 4910161,
       "sha256": "4c81d07f6fa222fe5a335451f27ce8e2d5d096f35dd766ab32092cb372d6fccb",
-      "commit": "e3be3603812f34877bd427e349ba7e56a92867ee",
+      "commit": "9f1a1ef2d06d6017959c2f012037096d687421c3",
       "updated": "2026-12-29T10:53:09+05:30"
     }
   ]
